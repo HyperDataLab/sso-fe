@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // auth.hyperdatalab.org: redirects to the homepage's Firebase login (sso-be retired).
+  "name": "hyperdatalab-auth",
+  "main": "cloudflare/redirect-worker.js",
+  "compatibility_date": "2026-11-11",
+  "observability": { "enabled": true },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "auth.hyperdatalab.org", "custom_domain": true }
+  ]
+}
