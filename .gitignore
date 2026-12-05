@@ -12,8 +12,3 @@ dist
 .next
 .env*
 ChatGPT Image Sep 14, 2026, 01_47_02 PM.png
-# OpenNext / Wrangler build output
-.open-next/
-.wrangler/
-.dev.vars
-!.env.production
